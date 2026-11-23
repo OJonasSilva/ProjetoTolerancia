@@ -1,0 +1,10 @@
+imdtravel-1    | {"ts":"2026-11-23T17:02:01.479336187Z","svc":"imdtravel","cid":"evidencia-1","event":"buy_in","ms":0}
+imdtravel-1    | {"ts":"2026-11-23T17:02:01.495087441Z","svc":"imdtravel","cid":"evidencia-1","event":"dep_call","ms":0,"dep":"airlineshub","method":"GET","url":"http://airlineshub:8080/flight?flight=IMD300&day=2026-12-07"}
+imdtravel-1    | {"ts":"2026-11-23T17:02:01.591001649Z","svc":"imdtravel","cid":"evidencia-1","event":"dep_done","ms":95,"dep":"airlineshub","status":200}
+imdtravel-1    | {"ts":"2026-11-23T17:02:01.591184302Z","svc":"imdtravel","cid":"evidencia-1","event":"dep_call","ms":0,"dep":"exchange","method":"GET","url":"http://exchange:8080/convert"}
+imdtravel-1    | {"ts":"2026-11-23T17:02:01.606167386Z","svc":"imdtravel","cid":"evidencia-1","event":"dep_done","ms":14,"dep":"exchange","status":200}
+imdtravel-1    | {"ts":"2026-11-23T17:02:01.606687440Z","svc":"imdtravel","cid":"evidencia-1","event":"dep_call","ms":0,"dep":"airlineshub","method":"POST","url":"http://airlineshub:8080/sell"}
+imdtravel-1    | {"ts":"2026-11-23T17:02:02.097025918Z","svc":"imdtravel","cid":"evidencia-1","event":"dep_done","ms":490,"dep":"airlineshub","status":201}
+imdtravel-1    | {"ts":"2026-11-23T17:02:02.098809012Z","svc":"imdtravel","cid":"evidencia-1","event":"dep_call","ms":0,"dep":"fidelity","method":"POST","url":"http://fidelity:8080/bonus"}
+imdtravel-1    | {"ts":"2026-11-23T17:02:03.650628020Z","svc":"imdtravel","cid":"evidencia-1","event":"dep_done","ms":1551,"dep":"fidelity","status":201}
+imdtravel-1    | {"ts":"2026-11-23T17:02:03.761294509Z","svc":"imdtravel","cid":"evidencia-1","event":"buy_out","ms":2282,"status":201}
