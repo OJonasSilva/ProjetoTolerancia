@@ -1,0 +1,33 @@
+PASS normal: 201, degraded=false, degradations vazio
+PASS normal: valores (350,50 x 5,50 = 1927,75; bônus 350)
+PASS normal: bônus creditado e venda registrada
+PASS normal: 20 compras simultâneas, todas 201
+PASS P1 flight pausado: status 201 em 1.47s (< 5 s)
+PASS P1 convert pausado: status 201 em 0.78s (< 5 s)
+PASS P1 sell pausado: status 200 em 1.43s (< 5 s)
+PASS P1 bonus pausado: status 201 em 1.53s (< 5 s)
+PASS P1 as quatro pausadas: responde em 2.52s (< 5 s)
+PASS P1 sem preço em cache e /flight pausado: 503 em 3.22s (< 5 s), sem vender
+PASS P2/P6 /convert sempre errado: todas as compras 201
+PASS P2 nenhuma resposta com taxa fora de [5,6] nem valor derivado dela
+PASS P2 nenhuma venda gravada fora de [5,6]
+PASS P6 usa taxa do cache enquanto jovem e depois o padrão, sempre declarado
+PASS P6 idade máxima do dado em cache respeitada (RATE_MAX_AGE_S=4)
+PASS P1 omissão: todas respondem em < 5 s (máx 1.49s)
+PASS P4 omissão: nenhuma 201; respostas 200 declaram venda não confirmada
+PASS P3 no máximo um /sell por requisição de compra
+PASS P3 assentos consumidos <= compras
+PASS P7 disjuntor aberto: falha rápida (0.01s) e sem novo /sell
+PASS P7 omissão termina: volta ao normal sozinho (201, sem degradação)
+PASS P4 /sales só tem vendas confirmadas; as incertas ficam em /unconfirmed
+PASS P5 Fidelity fora: todas as compras 201 com bonus-deferred
+PASS P1 Fidelity fora: compras em < 5 s
+PASS P5 bônus pendentes registrados
+PASS P5/P7 Fidelity volta: todos os bônus creditados sozinho, exatamente uma vez
+PASS P5 resposta do /bonus perdida: compra 201 e bônus creditado exatamente uma vez (sem duplicar)
+PASS P6 /flight lento: todas as compras 201 em < 5 s
+PASS P6 compras com preço do cache declaram a degradação
+PASS P7 disjuntor do /flight aberto: compras seguintes nem chamam o AirlinesHub
+PASS P7 /flight normaliza: volta ao preço ao vivo sozinho (sem degradação)
+PASS P6 /flight lento sem cache: compra 201 em 3.81s (< 5 s)
+Resumo: 32 passaram, 0 falharam

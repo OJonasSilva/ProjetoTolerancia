@@ -1,0 +1,24 @@
+Picked up JAVA_TOOL_OPTIONS: -XX:+IgnoreUnrecognizedVMOptions -XX:-UseBASE64Intrinsics
+{"ts":"2026-12-02T21:36:47.100301931Z","svc":"imdtravel","cid":"-","event":"started","ms":0,"port":18080}
+{"ts":"2026-12-02T21:36:47.536434063Z","svc":"imdtravel","cid":"-","event":"dep_call","ms":0,"dep":"exchange","method":"GET","url":"http://127.0.0.1:19102/convert"}
+{"ts":"2026-12-02T21:36:47.656032147Z","svc":"imdtravel","cid":"-","event":"dep_done","ms":119,"dep":"exchange","status":200}
+{"ts":"2026-12-02T21:36:47.912666924Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"buy_in","ms":0}
+{"ts":"2026-12-02T21:36:47.922032532Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"dep_call","ms":0,"dep":"airlineshub","method":"GET","url":"http://127.0.0.1:19101/flight?flight=IMD100&day=2026-12-01"}
+{"ts":"2026-12-02T21:36:48.657385427Z","svc":"imdtravel","cid":"-","event":"dep_call","ms":0,"dep":"exchange","method":"GET","url":"http://127.0.0.1:19102/convert"}
+{"ts":"2026-12-02T21:36:48.664842231Z","svc":"imdtravel","cid":"-","event":"dep_done","ms":7,"dep":"exchange","status":200}
+{"ts":"2026-12-02T21:36:49.667241605Z","svc":"imdtravel","cid":"-","event":"dep_call","ms":0,"dep":"exchange","method":"GET","url":"http://127.0.0.1:19102/convert"}
+{"ts":"2026-12-02T21:36:49.690247416Z","svc":"imdtravel","cid":"-","event":"dep_done","ms":23,"dep":"exchange","status":200}
+{"ts":"2026-12-02T21:36:50.691541817Z","svc":"imdtravel","cid":"-","event":"dep_call","ms":0,"dep":"exchange","method":"GET","url":"http://127.0.0.1:19102/convert"}
+{"ts":"2026-12-02T21:36:50.698470336Z","svc":"imdtravel","cid":"-","event":"dep_done","ms":6,"dep":"exchange","status":200}
+{"ts":"2026-12-02T21:36:50.939665699Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"dep_done","ms":3017,"dep":"airlineshub","status":200}
+{"ts":"2026-12-02T21:36:50.940760593Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"dep_call","ms":0,"dep":"exchange","method":"GET","url":"http://127.0.0.1:19102/convert"}
+{"ts":"2026-12-02T21:36:50.948124541Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"dep_done","ms":7,"dep":"exchange","status":200}
+{"ts":"2026-12-02T21:36:50.953366218Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"dep_call","ms":0,"dep":"airlineshub","method":"POST","url":"http://127.0.0.1:19101/sell"}
+{"ts":"2026-12-02T21:36:51.699482700Z","svc":"imdtravel","cid":"-","event":"dep_call","ms":0,"dep":"exchange","method":"GET","url":"http://127.0.0.1:19102/convert"}
+{"ts":"2026-12-02T21:36:51.707017948Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"dep_done","ms":753,"dep":"airlineshub","status":201}
+{"ts":"2026-12-02T21:36:51.708287833Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"bonus_enqueued","ms":0,"user":"tf","bonus":350}
+{"ts":"2026-12-02T21:36:51.708595800Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"dep_call","ms":0,"dep":"fidelity","method":"POST","url":"http://127.0.0.1:19103/bonus"}
+{"ts":"2026-12-02T21:36:51.708926276Z","svc":"imdtravel","cid":"-","event":"dep_done","ms":9,"dep":"exchange","status":200}
+{"ts":"2026-12-02T21:36:51.715391404Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"dep_done","ms":6,"dep":"fidelity","status":201}
+{"ts":"2026-12-02T21:36:51.716154457Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"bonus_done","ms":0,"user":"tf","how":"credited"}
+{"ts":"2026-12-02T21:36:51.717556627Z","svc":"imdtravel","cid":"77707a62-71dc-4d98-86e8-01d37eefe543","event":"buy_out","ms":3805,"status":201,"degradations":""}

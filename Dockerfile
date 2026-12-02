@@ -8,4 +8,4 @@ RUN apt-get update && apt-get install -y --no-install-recommends curl && rm -rf 
 COPY --from=build /out /app
 ENV PORT=8080
 EXPOSE 8080
-CMD ["java", "-cp", "/app", "imdtravel.Main"]
+CMD ["java", "-Dnetworkaddress.cache.ttl=5", "-Dnetworkaddress.cache.negative.ttl=0", "-cp", "/app", "imdtravel.Main"]

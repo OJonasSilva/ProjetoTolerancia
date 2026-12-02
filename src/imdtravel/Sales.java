@@ -11,9 +11,9 @@ import java.util.Map;
 final class Sales {
     private final Path file;
 
-    Sales(Path dir) throws IOException {
+    Sales(Path dir, String name) throws IOException {
         Files.createDirectories(dir);
-        this.file = dir.resolve("sales.jsonl");
+        this.file = dir.resolve(name);
         if (!Files.exists(file)) Files.createFile(file);
     }
 
